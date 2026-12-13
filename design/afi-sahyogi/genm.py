@@ -8,7 +8,8 @@ sys.argv = [sys.argv[0], 'dc', OUT]
 import importlib.util
 spec = importlib.util.spec_from_file_location('g', os.path.join(HERE, 'gen.py'))
 g = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(g)  # A4 के dc भी बनते हैं
+spec.loader.exec_module(g)
+g.write_dc(OUT)  # A4 के dc भी
 
 
 def I(n):

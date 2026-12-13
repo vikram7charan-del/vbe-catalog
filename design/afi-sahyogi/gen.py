@@ -143,7 +143,7 @@ FONTFACE = "".join(
     for fam, w, fn in [("Cinzel", 500, "Cinzel-500.ttf"), ("Cinzel", 700, "Cinzel-700.ttf"), ("Mukta", 400, "Mukta-400.ttf"),
                        ("Mukta", 600, "Mukta-600.ttf"), ("Mukta", 800, "Mukta-800.ttf"), ("'Tiro Devanagari Hindi'", 400, "Tiro-400.ttf")])
 
-if MODE == 'pdf':
+def write_pdf():
     html = f"""<!doctype html><html lang="hi"><head><meta charset="utf-8"><title>VBE — AFI सहयोगी हिस्सा (नमूना)</title>
 <style>@page{{size:210mm 297mm;margin:0}}body{{margin:0}}{FONTFACE}{CSS_A4}.pg{{page-break-after:always}}.pg:last-child{{page-break-after:auto}}</style></head>
 <body>{page_rice()}{page_tools()}</body></html>"""
@@ -151,7 +151,8 @@ if MODE == 'pdf':
     from weasyprint import HTML
     HTML(string=html).write_pdf(os.path.join(HERE, 'VBE-AFI-namuna-A4.pdf'))
     print('pdf ok')
-else:
+
+def write_dc(outdir):
     GF = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Tiro+Devanagari+Hindi&amp;family=Mukta:wght@400;600;800&amp;display=swap">'
     for fn, body, title in [('AFI-A4-Rice.dc.html', page_rice(), 'AFI A4 — Rice Cooking Machine'), ('AFI-A4-Tools.dc.html', page_tools(), 'AFI A4 — छोटे औज़ार')]:
         doc = f"""<!doctype html>
@@ -182,5 +183,9 @@ return {{}};
 </body>
 </html>
 """
-        open(os.path.join(sys.argv[2], fn), 'w').write(doc)
+        open(os.path.join(outdir, fn), 'w').write(doc)
     print('dc ok')
+
+
+if __name__ == '__main__':
+    write_pdf() if MODE == 'pdf' else write_dc(sys.argv[2])
