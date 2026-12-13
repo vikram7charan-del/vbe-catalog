@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>AFI A4 — छोटे औज़ार</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Tiro+Devanagari+Hindi&amp;family=Mukta:wght@400;600;800&amp;display=swap">
+<style>
+body{margin:0}
+
+.pg{width:794px;height:1123px;box-sizing:border-box;position:relative;background:#FFFFFF;color:#141B2D;font-family:Mukta,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+.hd{height:58px;background:#0F1E3D;display:flex;align-items:center;gap:12px;padding:0 36px;border-bottom:3px solid #C9A24A}
+.hd img{width:40px;height:34px}.hd .nm{font:700 13px/1 Cinzel,serif;letter-spacing:.2em;color:#E2C27A}.hd .hi{font:400 14px/1 'Tiro Devanagari Hindi',serif;color:#F4EAD2;margin-left:auto}
+.pt{display:flex;align-items:center;gap:14px;margin:14px 36px 0;padding:10px 14px;border:1px solid #E4E1D8;border-top:3px solid #2456A6;border-radius:12px}
+.pt img{height:46px}.pt b{display:block;font:800 15px/20px Mukta,sans-serif}.pt small{display:block;font:400 11px/15px Mukta,sans-serif;color:#4B5468}
+.gem{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:5px;height:24px;box-sizing:border-box;padding:0 12px;border-radius:999px;background:#E6F3EC;color:#2E7D5B;font:600 12px/16px Mukta,sans-serif}
+.bd{padding:0 36px;flex:1 1 auto}.bd>*+*{margin-top:10px}
+.eb{font:500 11px/14px Cinzel,serif;letter-spacing:.18em;color:#8A6A1F;margin:14px 0 0}
+.t1{font:700 30px/34px Cinzel,serif;margin:2px 0 0;color:#0F1E3D}.t1s{font:600 14px/18px Mukta,sans-serif;letter-spacing:.06em;color:#4B5468;margin:2px 0 0}
+.th{font:400 18px/26px 'Tiro Devanagari Hindi',serif;margin:2px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chip{display:inline-flex;align-items:center;height:24px;box-sizing:border-box;padding:0 11px;border-radius:999px;border:1px solid #E4E1D8;background:#F7F5F0;font:600 12px/16px Mukta,sans-serif}
+.ft{height:40px;background:#0F1E3D;color:#F4EAD2;display:flex;align-items:center;gap:10px;padding:0 36px;font:400 12px/1 Mukta,sans-serif}
+.ft b{color:#E2C27A;font-weight:600}.ft .pn{margin-left:auto;font:700 11px/1 Cinzel,serif;letter-spacing:.15em;color:#C9A24A}
+.lineup{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:12px 20px 0;border-bottom:2px solid #C9A24A;background:#FFFFFF}
+.lineup figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}.lineup figcaption{font:800 14px/18px Mukta,sans-serif;color:#0F1E3D;padding-bottom:6px}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+.fl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px;font:400 13.5px/19px Mukta,sans-serif}
+.fl li{padding-left:16px;position:relative}.fl li:before{content:"";position:absolute;left:2px;top:7px;width:6px;height:6px;border:1.5px solid #C9A24A;transform:rotate(45deg)}
+.card{border:1px solid #E4E1D8;border-radius:12px;padding:10px 14px;background:#F7F5F0}
+.card h4{margin:0 0 4px;font:800 13px/18px Mukta,sans-serif;color:#0F1E3D}
+.tm{width:100%;border-collapse:collapse;font:400 13px/18px Mukta,sans-serif}.tm td{padding:3px 0;border-bottom:1px solid #E4E1D8}.tm td+td{text-align:right;font-weight:600}
+.note{font:400 11px/15px Mukta,sans-serif;color:#4B5468;margin:6px 0 0}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.strip figure{margin:0}.strip img{width:100%;height:76px;object-fit:cover;border-radius:8px;display:block;border:1px solid #E4E1D8}
+.strip figcaption{font:400 11px/14px Mukta,sans-serif;color:#4B5468;margin-top:3px}
+.h3{font:800 14px/20px Mukta,sans-serif;margin:0;color:#0F1E3D}
+.vt{width:100%;border-collapse:collapse;font:400 12.5px/17px Mukta,sans-serif;border:1px solid #E4E1D8}
+.vt th{background:#0F1E3D;color:#F4EAD2;font:600 11px/14px Mukta,sans-serif;text-align:left;padding:7px 9px;border-bottom:2px solid #C9A24A}
+.vt td{padding:6px 9px;border-top:1px solid #E4E1D8}.vt tr:nth-child(even) td{background:#F7F5F0}.vt td.n{text-align:right;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.tl{border:1px solid #E4E1D8;border-radius:12px;overflow:hidden;background:#FFFFFF;display:flex;flex-direction:column}
+.tl .ph{height:132px;display:flex;align-items:center;justify-content:center;padding:6px;box-sizing:border-box}.tl .ph img{max-width:150px;max-height:120px;object-fit:contain}
+.tl .tx{padding:6px 10px 8px;border-top:1px solid #E4E1D8;background:#FBFAF6}
+.tl b{display:block;font:600 12.5px/16px Mukta,sans-serif}.tl span{display:block;font:400 11.5px/15px Mukta,sans-serif;color:#4B5468}
+.ask{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:12px;background:#0F1E3D;color:#F4EAD2}
+.ask b{font:400 17px/24px 'Tiro Devanagari Hindi',serif;color:#E2C27A}.ask span{font:400 12.5px/18px Mukta,sans-serif}
+
+</style>
+</helmet>
+<div class="pg">
+<div class="hd"><img src="/_blob/db00d232d39109ac6db056aad8342eb0" alt="VBE लोगो"><span class="nm">VANDE BHARAT ENTERPRISES</span><span class="hi">मेस, कुक-हाउस और बेकरी मशीनें</span></div>
+<div class="bd">
+<div style="display:flex;align-items:flex-end;gap:16px"><div><p class="eb">Bakery &amp; Kitchen Tools · Ambala Frost</p>
+<h2 class="t1">Bakery &amp; Kitchen Tools</h2>
+<p class="th">बेकरी और रसोई के छोटे औज़ार</p></div>
+<img src="/_blob/b63ce72f16b4299dedff050bfbf20e27" alt="Ambala Frost Industries लोगो" style="height:44px;margin-left:auto;margin-bottom:6px"></div>
+<div class="chips"><span class="chip">Cook House</span><span class="chip">Officer's Mess</span><span class="chip">JCO Mess</span><span class="gem" style="margin-left:0">✓ GeM पर उपलब्ध</span></div>
+<div class="grid"><div class="tl"><div class="ph"><img src="/_blob/09473554331a5f9438bd3a6f435d35d7" alt="Silver Cotton Gloves"></div><div class="tx"><b>Silver Cotton Gloves</b><span>गर्मी से बचाने वाले दस्ताने</span></div></div><div class="tl"><div class="ph"><img src="/_blob/1725f4f47b91827eb2a175e4ea21e37c" alt="Disposable Piping Bag"></div><div class="tx"><b>Disposable Piping Bag</b><span>क्रीम भरने की थैली</span></div></div><div class="tl"><div class="ph"><img src="/_blob/e0aab68cada84c885b29194da8633bb6" alt="Cookie Cutter Plain"></div><div class="tx"><b>Cookie Cutter Plain</b><span>गोल कुकी कटर सेट</span></div></div><div class="tl"><div class="ph"><img src="/_blob/2575311fad0eb5fcc73f0835b759e66c" alt="Nozzel Set 24 Pc"></div><div class="tx"><b>Nozzel Set 24 Pc</b><span>सजावट नोज़ल, 24 पीस</span></div></div><div class="tl"><div class="ph"><img src="/_blob/973b0d586bee94e0a49d9036b1bb60b8" alt="Pizza Dough Cutter"></div><div class="tx"><b>Pizza Dough Cutter</b><span>आटे में छेद करने का रोलर</span></div></div><div class="tl"><div class="ph"><img src="/_blob/85a052fb6e1a39fdbc14f7908231cf1f" alt="Silicon Silpat"></div><div class="tx"><b>Silicon Silpat</b><span>बेकिंग की सिलिकॉन शीट</span></div></div><div class="tl"><div class="ph"><img src="/_blob/8cb49aa3424d92698cdc58da35b388dd" alt="Cake Smoother"></div><div class="tx"><b>Cake Smoother</b><span>केक चिकना करने का औज़ार</span></div></div><div class="tl"><div class="ph"><img src="/_blob/c4d8de0ccbc21bc87cccc520f16d6981" alt="Butter Brush"></div><div class="tx"><b>Butter Brush</b><span>मक्खन/तेल का ब्रश</span></div></div><div class="tl"><div class="ph"><img src="/_blob/5c7fb35f8f44993e606ed5e350d0f19f" alt="Kitchen Timer"></div><div class="tx"><b>Kitchen Timer</b><span>रसोई की घड़ी</span></div></div><div class="tl"><div class="ph"><img src="/_blob/62fb76b7604471ee691942d7d7a09b61" alt="Oven Thermometer"></div><div class="tx"><b>Oven Thermometer</b><span>ओवन का तापमापी</span></div></div><div class="tl"><div class="ph"><img src="/_blob/fae83b3f9c0cd9bb0e884fbd1cf94da5" alt="Measuring Spoon"></div><div class="tx"><b>Measuring Spoon</b><span>नाप के चम्मच</span></div></div><div class="tl"><div class="ph"><img src="/_blob/cc751d29b42eb34275995e0fff104a8f" alt="Non Stick Cake Box"></div><div class="tx"><b>Non Stick Cake Box</b><span>केक के साँचे</span></div></div><div class="tl"><div class="ph"><img src="/_blob/80fa277adde3a5ba0e9a0e52c690f983" alt="Digital Thermometer"></div><div class="tx"><b>Digital Thermometer</b><span>डिजिटल तापमापी</span></div></div><div class="tl"><div class="ph"><img src="/_blob/ed63a70d826952a5a063848e44197ef3" alt="Non Stick Square Cake Pan"></div><div class="tx"><b>Non Stick Square Cake Pan</b><span>चौकोर केक पैन</span></div></div><div class="tl"><div class="ph"><img src="/_blob/7863616df60a7470d5cc9a6f0f8d4552" alt="Cake Leveler"></div><div class="tx"><b>Cake Leveler</b><span>केक की परतें काटने वाला</span></div></div><div class="tl"><div class="ph"><img src="/_blob/ce817666b10910fe184e9551356f125a" alt="Cereal Dispenser Double"></div><div class="tx"><b>Cereal Dispenser Double</b><span>दो डिब्बों का डिस्पेंसर</span></div></div></div>
+<div class="ask"><div><b>सूची भेजिए, कोटेशन हम देंगे</b><br><span>अलग-अलग या पूरा सेट · बाकी 40 से ज़्यादा औज़ार पूरे कैटलॉग में · Ambala Frost Industries (हमारी सहयोगी कंपनी) का माल</span></div></div>
+</div>
+<div class="ft"><span><b>भाव कोटेशन पर</b> · WhatsApp 6367183480</span><span>· वंदे भारत एंटरप्राइजेज, जालीपा कैंट, बाड़मेर</span><span class="pn">AFI · 02</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

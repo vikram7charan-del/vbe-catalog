@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Tiro+Devanagari+Hindi&family=Mukta:wght@400;600;800&display=swap");
+body{margin:0;font-family:var(--font-sans);background:var(--surface);color:var(--ink)}
+.vbe-row{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center;padding:var(--space-4)}
+.vbe-stack{display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-4)}
+/* बटन */
+.vbe-btn{font:600 16px/24px var(--font-sans);min-height:48px;padding:0 var(--space-6);border-radius:var(--radius-md);border:1px solid var(--line);background:var(--surface-raised);color:var(--ink);display:inline-flex;align-items:center;gap:var(--space-2);cursor:pointer}
+.vbe-btn-primary{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.vbe-btn-gold{background:var(--gold-soft);border-color:var(--gold);color:var(--ink)}
+.vbe-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.vbe-btn svg{width:20px;height:20px}
+/* बिल्ले */
+.vbe-badge{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:0 var(--space-3);border-radius:var(--radius-pill);font:600 13px/18px var(--font-sans);border:1px solid var(--line);color:var(--ink);background:var(--surface-raised)}
+.vbe-badge svg{width:14px;height:14px;flex:none}
+.vbe-badge-oem{background:var(--navy);border-color:var(--gold);color:#F4EAD2}
+.vbe-badge-gem{background:var(--success-soft);border-color:transparent;color:var(--success)}
+.vbe-badge-use{background:var(--surface-alt);border-color:var(--line);color:var(--ink)}
+.vbe-badge-partner{background:var(--surface-raised);border-color:var(--partner-blue);color:var(--partner-blue)}
+/* कार्ड */
+.vbe-card{background:var(--surface-raised);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);overflow:hidden;display:flex;flex-direction:column}
+.vbe-card-photo{position:relative;aspect-ratio:4/3;background:#FFFFFF;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.vbe-card-photo img{max-width:86%;max-height:86%;object-fit:contain}
+.vbe-card-body{padding:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2)}
+.vbe-eyebrow{font:500 11px/16px var(--font-display);letter-spacing:.18em;color:var(--gold-ink);text-transform:uppercase}
+.vbe-title{font:800 19px/26px var(--font-sans);color:var(--ink);margin:0}
+.vbe-sub{font:400 14px/20px var(--font-sans);color:var(--ink-muted);margin:0}
+.vbe-chips{display:flex;flex-wrap:wrap;gap:6px}
+/* तालिका */
+.vbe-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-md)}
+.vbe-table{border-collapse:collapse;width:100%;min-width:520px;font:400 14px/20px var(--font-sans);color:var(--ink)}
+.vbe-table th{background:var(--navy);color:#F4EAD2;font:600 12px/16px var(--font-sans);letter-spacing:.04em;text-align:left;padding:10px 12px;border-bottom:2px solid var(--gold)}
+.vbe-table td{padding:10px 12px;border-top:1px solid var(--line)}
+.vbe-table tr:nth-child(even) td{background:var(--surface-alt)}
+.vbe-table td.num{font-variant-numeric:tabular-nums;text-align:right}
+/* वॉटरमार्क */
+.vbe-wm{position:absolute;right:12px;bottom:10px;display:flex;align-items:center;gap:6px;color:var(--navy);opacity:.42;pointer-events:none}
+.vbe-wm img{width:26px;height:22px}
+.vbe-wm span{font:700 10px/1 var(--font-display);letter-spacing:.2em}
+/* सहयोगी पट्टी */
+.vbe-partner{display:flex;align-items:center;gap:var(--space-4);padding:var(--space-4);border-radius:var(--radius-lg);background:var(--surface-raised);border:1px solid var(--line);border-left-width:1px}
+.vbe-partner img{height:48px;width:auto}
+.vbe-partner-name{font:800 16px/22px var(--font-sans);margin:0;color:var(--ink)}
+.vbe-partner-note{font:400 12px/17px var(--font-sans);margin:0;color:var(--ink-muted)}
