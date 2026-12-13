@@ -1,33 +1,27 @@
-# VBE डिज़ाइन — वेबसाइट और कैटलॉग के लिए (कदम 2, 13-12-2026)
+# VBE डिज़ाइन — v2 "महँगी कंपनी" रूप (13-12-2026)
 
-**दिशा:** (क) शाही विरासत — नेवी + सोना, झरोखे वाला लोगो — पर पेज में (ग) जैसी **खुली सफ़ेद जगह और बड़े साफ़ फोटो**। विक्रम जी का चुनाव, 13-12-2026।
-
-- पूरा डिज़ाइन-सिस्टम (claude.ai, निजी): https://claude.ai/artifact/FaRavFsdfhxMgxaLv4CV1w — नाम "VBE शाही"
-- रंग/अक्षर/नाप की मशीन-पढ़ने लायक फ़ाइल: `design/tokens.json`
-- ब्रांड-किताब (पूरे नियम): `design/kadam-2-design-system/README-brand-book.md`
-- घटक (बटन, बिल्ले, कार्ड, तालिका, वॉटरमार्क, AFI पट्टी) की CSS: `design/kadam-2-design-system/components/bundle.css` (क्लास `vbe-…`) और हर घटक का `README.md` + `preview.html`
-- लोगो: `design/kadam-2-design-system/assets/Logos/*.svg` (अक्षर पहले से path में बदले हैं, फ़ॉन्ट नहीं चाहिए)
+विक्रम जी की दिशा: Apple / Taj / Tanishq / Raymond जैसा — **बड़ी साफ़ फोटो, कम लिखाई, खुली सफ़ेद/क्रीम जगह; नेवी गहरा, सोना सिर्फ़ बारीक लकीरों और छोटे निशानों में; अंग्रेज़ी serif, हिंदी साफ़ मोटा; गोल कोने, नरम छाया, खिसकाने पर हल्की animation।**
+पुराना v1 (नेवी-सोना भारी रूप) `design/archive-v1/` में रखा है — अब इस्तेमाल न करें।
 
 ## संपर्क (पक्का)
+हर पेज, PDF, वेबसाइट, कार्ड पर: **WhatsApp / कॉल 9509553600** · `https://wa.me/919509553600`
 
-हर पेज, PDF, वेबसाइट और कार्ड पर एक ही नंबर: **WhatsApp / कॉल 9509553600** — लिंक `https://wa.me/919509553600` (विक्रम जी, 13-12-2026; `tokens.json` → `meta.contact` में भी)।
+## लोगो
+- **मुख्य: (क) झरोखा मोनोग्राम** — कटावदार राजस्थानी मेहराब में VBE। बड़ी जगह (कवर, वेबसाइट हीरो) पर बारीक रूप; छोटी जगह (कार्ड, टैब, WhatsApp, बिल, हेडर) पर **सादा मोटा रूप** `design/v2-naya-roop/logo/vbe-mark-simple-navy.svg` / `-cream.svg`।
+- **मुहर: (ख) शाही मुहर** — लेटरहेड, कोटेशन, सर्टिफ़िकेट पर दस्तख़त के पास; हर फर्म की अपनी (नाम किनारे पर, बीच में फर्म के अक्षर, नीचे AUTHORISED SIGNATORY)। बनाने का कोड `design/v2-print/v2base.py` → `seal()`।
+- वेबसाइट: `favicon-16.png`, `favicon-32.png` (टैब), `app-icon-180.png` (apple-touch-icon), `app-icon-512.png`; WhatsApp फोटो `whatsapp-dp-640.png` — सब `design/v2-naya-roop/logo/`।
+- सेना का लोगो/चिह्न या "Army Approved" VBE के नाम पर कभी नहीं। AFI के दावे (ISO 9001-2015, Army Approved Company) सिर्फ़ AFI के नाम से, "AFI के कैटलॉग के अनुसार" लिखकर।
 
-## वेबसाइट में कैसे लगाएँ (छोटा)
+## रंग और अक्षर
+`design/tokens.json` (v2)। नेवी #0B1A33 · क्रीम #F7F3EC · रेत #EDE6DA (फोटो की खाली जगह) · सफ़ेद · रेखा #E3DCCF · सोना #B8954A (सिर्फ़ लकीर) · gold-ink #8C6A2A (छोटी eyebrow पंक्ति)।
+अक्षर: **Cormorant Garamond** (अंग्रेज़ी शीर्षक, बड़े अंक) + **Mukta 700/800** (हिंदी शीर्षक), Mukta 400 पाठ — Google Fonts।
 
-1. `tokens.json` से CSS चर बनाएँ: हर रंग `--<name>` (लाइट थीम `:root`, डार्क `[data-theme="dark"]`), `--space-*`, `--radius-*`, `--shadow-*`, फ़ॉन्ट `--font-display` / `--font-heading-hi` / `--font-sans`।
-2. Google Fonts: `Cinzel:wght@500;700`, `Tiro Devanagari Hindi`, `Mukta:wght@400;600;800`।
-3. `bundle.css` जैसी की तैसी लगाएँ; HTML के नमूने हर घटक के `preview.html` में।
-4. पक्के नियम: कहीं भाव नहीं (बटन "कोटेशन में जोड़ें" / "कोटेशन माँगें"); यूनिट/खरीदार के नाम नहीं; सेना का लोगो या "Army Approved" VBE के नाम पर नहीं; `gold` सफ़ेद पर अक्षर के लिए नहीं (`gold-ink` लें); फोन पर पाठ ≥16px, छूने की जगह ≥44px।
+## वेबसाइट में कैसे लगाएँ
+1. `tokens.json` → CSS चर (`--navy`, `--cream`…, `--radius-lg`, `--shadow-soft`)।
+2. नमूना स्क्रीनें (HTML): `design/v2-naya-roop/V2-Product.dc.html` (सामान-पेज: लकड़ी/फ़िनिश/सेट चुनना, कोटेशन बटन), `V2-Cover.dc.html`, `V2-Card.dc.html`, `V2-Logos.dc.html`, `V2-Small-Logos.dc.html`। `<x-dc>` के अंदर का HTML और `renderVals()` का तर्क React/सादे JS में उतारें।
+3. Animation: `.rv{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}` + `@supports (animation-timeline: view()){.rv{animation-timeline:view();animation-range:entry 0% entry 55%}}`; hover पर `translateY(-3px)`।
+4. फोटो: अभी खाली (रेत रंग की गोल-कोने वाली जगह) — असली फोटो विक्रम जी देंगे; कोई stock/नकली फोटो नहीं। AFI के फोटो उनके अपने कैटलॉग से (उन पर AFI का वॉटरमार्क)।
+5. कहीं भाव नहीं: बटन "कोटेशन माँगें" → wa.me/919509553600।
 
-## रंग (लाइट थीम)
-
-नेवी `#0F1E3D` · सोना `#C9A24A` · सुनहरे अक्षर `#8A6A1F` · हाथीदाँत पट्टी `#F7F5F0` · पाठ `#141B2D` / `#4B5468` · रेखा `#E4E1D8` · अखरोटी `#5C2A1E` (सिर्फ़ फर्नीचर फ्रेम) · GeM हरा `#2E7D5B` · AFI नीला `#2456A6` (सिर्फ़ AFI पट्टी)
-
-## AFI सहयोगी हिस्सा
-
-`design/afi-sahyogi/` — Ambala Frost Industries (हमारी सहयोगी कंपनी) के लिए कैटलॉग-हिस्से के 2 नमूना पेज:
-- `VBE-AFI-namuna-A4.pdf` — A4 के 2 पेज (Rice Cooking Machine + तालिका, छोटे औज़ारों का ग्रिड)
-- `AFI-Mobile-*.dc.html`, `AFI-A4-*.dc.html` — Claude Design कैनवास के पेज (कैनवास: https://claude.ai/artifact/QJ2ETnoV7Z5YQs9J9kKLKw, पेज "AFI सहयोगी हिस्सा")
-- `images/` — AFI 2026-27 कैटलॉग (पेज 1, 5, 7) से काटे फोटो; AFI का अपना वॉटरमार्क उन पर है, VBE का नहीं लगाना
-- `gen.py` / `genm.py` — A4 PDF (WeasyPrint) और कैनवास पेज बनाने की स्क्रिप्ट (फ़ॉन्ट TTF `/home/user/fonts/` में चाहिए — Google Fonts से)
-- AFI के दावे ("ISO 9001-2015", "Army Approved Company") सिर्फ़ AFI के नाम से, "AFI के कैटलॉग के अनुसार" लिखकर।
+## छपाई की फ़ाइलें (v2)
+`design/v2-print/`: `VBE-Catalogue-2026-27-v2.pdf` (7 पेज), `VBE-Visiting-Card-Vikram-v2.pdf` (3.5×2 इंच + 3 mm ब्लीड, आगा+पीछा), `Letterhead-5-Firms-v2.pdf`, `Quotation-5-Firms-v2.pdf` + हर फर्म की अलग फ़ाइल। स्क्रिप्ट `gen_v2_print.py` (फ़ॉन्ट TTF `/home/user/fonts/`, फोटो `/home/user/afi-crops/` — दूसरे खाते में रास्ते बदलें; फर्म-जानकारी `design/kadam-5-card-letterhead/gen5.py` की FIRMS सूची से)।
