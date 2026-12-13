@@ -8,7 +8,7 @@
 
 ## लोगो
 - **मुख्य: (क) झरोखा मोनोग्राम** — कटावदार राजस्थानी मेहराब में VBE। बड़ी जगह (कवर, वेबसाइट हीरो) पर बारीक रूप; छोटी जगह (कार्ड, टैब, WhatsApp, बिल, हेडर) पर **सादा मोटा रूप** `design/v2-naya-roop/logo/vbe-mark-simple-navy.svg` / `-cream.svg`।
-- **मुहर: (ख) शाही मुहर** — लेटरहेड, कोटेशन, सर्टिफ़िकेट पर दस्तख़त के पास; हर फर्म की अपनी (नाम किनारे पर, बीच में फर्म के अक्षर, नीचे AUTHORISED SIGNATORY)। बनाने का कोड `design/v2-print/v2base.py` → `seal()`।
+- फर्म की मुहर, लेटरहेड, कोटेशन और विज़िटिंग कार्ड इस सार्वजनिक रिपो में नहीं — वे vikram7charan-del/vbe-hisab-app (निजी) के `design/` में हैं (13-12)।
 - वेबसाइट: `favicon-16.png`, `favicon-32.png` (टैब), `app-icon-180.png` (apple-touch-icon), `app-icon-512.png`; WhatsApp फोटो `whatsapp-dp-640.png` — सब `design/v2-naya-roop/logo/`।
 - सेना का लोगो/चिह्न या "Army Approved" VBE के नाम पर कभी नहीं। AFI के दावे (ISO 9001-2015, Army Approved Company) सिर्फ़ AFI के नाम से, "AFI के कैटलॉग के अनुसार" लिखकर।
 
@@ -18,10 +18,11 @@
 
 ## वेबसाइट में कैसे लगाएँ
 1. `tokens.json` → CSS चर (`--navy`, `--cream`…, `--radius-lg`, `--shadow-soft`)।
-2. नमूना स्क्रीनें (HTML): `design/v2-naya-roop/V2-Product.dc.html` (सामान-पेज: लकड़ी/फ़िनिश/सेट चुनना, कोटेशन बटन), `V2-Cover.dc.html`, `V2-Card.dc.html`, `V2-Logos.dc.html`, `V2-Small-Logos.dc.html`। `<x-dc>` के अंदर का HTML और `renderVals()` का तर्क React/सादे JS में उतारें।
+2. नमूना स्क्रीनें (HTML): `design/v2-naya-roop/V2-Product.dc.html` (सामान-पेज: लकड़ी/फ़िनिश/सेट चुनना, कोटेशन बटन), `V2-Cover.dc.html`, `V2-Small-Logos.dc.html`। `<x-dc>` के अंदर का HTML और `renderVals()` का तर्क React/सादे JS में उतारें।
 3. Animation: `.rv{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}` + `@supports (animation-timeline: view()){.rv{animation-timeline:view();animation-range:entry 0% entry 55%}}`; hover पर `translateY(-3px)`।
 4. फोटो: अभी खाली (रेत रंग की गोल-कोने वाली जगह) — असली फोटो विक्रम जी देंगे; कोई stock/नकली फोटो नहीं। AFI के फोटो उनके अपने कैटलॉग से (उन पर AFI का वॉटरमार्क)।
 5. कहीं भाव नहीं: बटन "कोटेशन माँगें" → wa.me/919509553600।
 
 ## छपाई की फ़ाइलें (v2)
-`design/v2-print/`: `VBE-Catalogue-2026-27-v2.pdf` (7 पेज), `VBE-Visiting-Card-Vikram-v2.pdf` (3.5×2 इंच + 3 mm ब्लीड, आगा+पीछा), `Letterhead-5-Firms-v2.pdf`, `Quotation-5-Firms-v2.pdf` + हर फर्म की अलग फ़ाइल। स्क्रिप्ट `gen_v2_print.py` (फ़ॉन्ट TTF `/home/user/fonts/`, फोटो `/home/user/afi-crops/` — दूसरे खाते में रास्ते बदलें; फर्म-जानकारी `design/kadam-5-card-letterhead/gen5.py` की FIRMS सूची से)।
+`design/v2-print/VBE-Catalogue-2026-27-v2.pdf` (7 पेज कैटलॉग) — यहाँ।
+विज़िटिंग कार्ड, पाँचों फर्म के लेटरहेड-कोटेशन, मुहर और उनका कोड (`gen_v2_print.py`, `v2base.py`, `gen5.py`, `genv2.py`, `gensmall.py`) — vikram7charan-del/vbe-hisab-app (निजी) के `design/` में (13-12, विक्रम जी: सार्वजनिक रिपो में कोई मुहर, GSTIN या फर्म का कागज़ नहीं)।
