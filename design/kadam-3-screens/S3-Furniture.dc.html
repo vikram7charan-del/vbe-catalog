@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>VBE फर्नीचर बनवाइए (फ़ोन)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Tiro+Devanagari+Hindi&amp;family=Mukta:wght@400;600;800&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+.ph{width:360px;box-sizing:border-box;position:relative;background:#FFFFFF;color:#141B2D;font-family:Mukta,sans-serif;overflow:hidden}
+.bar{height:56px;background:#0F1E3D;border-bottom:2px solid #C9A24A;display:flex;align-items:center;gap:8px;padding:0 6px 0 14px}
+.ib{width:44px;height:44px;border:0;background:transparent;color:#F4EAD2;display:flex;align-items:center;justify-content:center;position:relative;padding:0;text-decoration:none}
+.ib svg{width:22px;height:22px}.cnt{position:absolute;top:6px;right:3px;min-width:18px;height:18px;border-radius:9px;background:#C9A24A;color:#0F1E3D;font:800 11px/18px Mukta,sans-serif;text-align:center}
+.chip{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;border:1px solid #E4E1D8;background:#F7F5F0;font:600 13px/18px Mukta,sans-serif;color:#141B2D;white-space:nowrap}
+.oem{background:#0F1E3D;border-color:#C9A24A;color:#F4EAD2}.gem{background:#E6F3EC;border-color:#E6F3EC;color:#2E7D5B}
+.opt{min-height:44px;padding:4px 12px;border-radius:12px;border:1px solid #E4E1D8;background:#FFFFFF;font:600 14px/18px Mukta,sans-serif;color:#141B2D;text-align:center;cursor:pointer}
+.opt.on{background:#0F1E3D;border-color:#0F1E3D;color:#FFFFFF}
+.tick{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;border:1px solid #E4E1D8;border-radius:12px;background:#FFFFFF;font:600 14px/20px Mukta,sans-serif;color:#141B2D;cursor:pointer;width:100%;text-align:left}
+.tick .bx{width:22px;height:22px;border-radius:6px;border:2px solid #9AA1B0;flex:none;display:flex;align-items:center;justify-content:center;color:#FFFFFF}
+.tick.on{border-color:#0F1E3D;background:#F7F5F0}.tick.on .bx{background:#0F1E3D;border-color:#0F1E3D}
+.sec{font:800 17px/24px Mukta,sans-serif;margin:0;color:#0F1E3D}.mut{color:#4B5468}
+.btn{min-height:48px;border-radius:12px;border:1px solid #0F1E3D;background:#0F1E3D;color:#FFFFFF;font:600 16px/22px Mukta,sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;text-decoration:none;cursor:pointer}
+.btn.gh{background:#FFFFFF;color:#0F1E3D;border-color:#E4E1D8}.btn.gd{background:#F6EDD6;border-color:#C9A24A;color:#141B2D}
+.card{border:1px solid #E4E1D8;border-radius:16px;overflow:hidden;background:#FFFFFF;text-decoration:none;color:#141B2D;display:block}
+.eb{font:500 11px/16px Cinzel,serif;letter-spacing:.16em;color:#8A6A1F;text-transform:uppercase}
+.h1{margin:2px 0 0;font:700 25px/30px Cinzel,serif;color:#0F1E3D}.hi{margin:2px 0 0;font:400 18px/26px 'Tiro Devanagari Hindi',serif}
+.fld{display:flex;flex-direction:column;gap:4px;font:600 13px/18px Mukta,sans-serif;color:#4B5468}
+.fld input,.fld textarea{font:400 16px/22px Mukta,sans-serif;color:#141B2D;border:1px solid #D5D2C8;border-radius:12px;padding:12px;min-height:48px;box-sizing:border-box;background:#FFFFFF}
+</style>
+</helmet>
+<div class="ph" style="height:1300px">
+<div class="bar"><a class="ib" href="S3-Category.dc.html" aria-label="पीछे" style="margin-left:-10px"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><span style="font:600 15px/20px Mukta,sans-serif;color:#F4EAD2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">फर्नीचर बनवाइए</span>
+<a class="ib" href="#" aria-label="खोजें" style="margin-left:auto"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></a>
+<a class="ib" href="S3-Quote.dc.html" aria-label="कोटेशन सूची, 2 सामान"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10l2 3v13H5V7z"/><path d="M9 11h6M9 15h4"/></svg><span class="cnt">2</span></a></div>
+<div style="position:relative;height:220px;background:#3B1D14;border-bottom:2px solid #C9A24A;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 240 150" width="250" height="156" role="img" aria-label="चुनी फ़िनिश में सोफ़े का चित्र"><path d="M30 78h180v40H30zM40 78V46q0-16 18-16h124q18 0 18 16v32" fill="{{tone}}" stroke="#E2C27A" stroke-width="2.5"/><path d="M16 74q14-6 22 8v36H16zM224 74q-14-6-22 8v36h22z" fill="{{tone}}" stroke="#E2C27A" stroke-width="2.5"/><path d="M36 118v14M204 118v14" stroke="#E2C27A" stroke-width="4"/><circle cx="120" cy="52" r="6" fill="#C9A24A"/><circle cx="80" cy="52" r="3" fill="#C9A24A"/><circle cx="160" cy="52" r="3" fill="#C9A24A"/></svg>
+<span style="position:absolute;right:12px;bottom:10px;font:700 10px/1 Cinzel,serif;letter-spacing:.2em;color:#C9A24A;opacity:.75">VBE</span></div>
+<div style="padding:14px 14px 0;display:flex;flex-direction:column;gap:16px">
+<div><div class="eb">Sofa Set · Made to order</div><h1 class="h1">Heritage Sofa Set</h1><p class="hi">लकड़ी, फ़िनिश और काम आप चुनिए</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip oem">हम बनाते हैं (OEM)</span><span class="chip">Officer's Mess</span><span class="chip">ऑफिस</span></div>
+<div><p class="sec" style="margin-bottom:8px">लकड़ी</p><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><sc-for list="{{woods}}" as="o" hint-placeholder-count="2"><button type="button" class="{{o.cls}}" onClick="{{o.pick}}">{{o.t}}</button></sc-for></div></div>
+<div><p class="sec" style="margin-bottom:8px">फ़िनिश (रंग)</p><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px"><sc-for list="{{fins}}" as="f" hint-placeholder-count="4"><button type="button" onClick="{{f.pick}}" style="display:flex;flex-direction:column;align-items:center;gap:6px;background:transparent;border:0;padding:4px 0;cursor:pointer"><span style="{{f.sw}}"></span><span style="{{f.lbl}}">{{f.t}}</span></button></sc-for></div></div>
+<div><p class="sec" style="margin-bottom:8px">कारीगरी</p><div style="display:flex;flex-direction:column;gap:8px"><sc-for list="{{works}}" as="x" hint-placeholder-count="3"><button type="button" class="{{x.cls}}" onClick="{{x.pick}}"><span class="bx">{{x.mark}}</span>{{x.t}}</button></sc-for></div></div>
+<div><p class="sec" style="margin-bottom:8px">सेट</p><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><sc-for list="{{sizes}}" as="o" hint-placeholder-count="3"><button type="button" class="{{o.cls}}" onClick="{{o.pick}}">{{o.t}}</button></sc-for></div></div>
+<div style="border-radius:16px;background:#F6EDD6;border:1px solid #C9A24A;padding:14px 16px"><div style="font:600 12px/16px Mukta,sans-serif;color:#8A6A1F">आपका चुनाव</div><div style="font:600 15px/22px Mukta,sans-serif;margin-top:4px">{{summary}}</div></div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;background:#FFFFFF;border-top:1px solid #E4E1D8;box-shadow:0 -8px 24px rgba(15,30,61,0.08);display:flex;gap:10px">
+<a class="btn gh" href="https://wa.me/919509553600" aria-label="WhatsApp पर पूछें" style="width:52px;padding:0;flex:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.5 19z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5l1.2-1.2 2 1-.6 1.6c-3.6.4-8.4-4.4-8-8l1.6-.6 1 2z"/></svg></a>
+<a class="btn" href="S3-Quote.dc.html" style="flex:1">कोटेशन में जोड़ें</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":1300}}'>
+class Component extends DCLogic {
+state = { wood: 1, fin: 1, work: { brass: true, jaali: false, carve: true }, size: 1 };
+renderVals() {
+const woods = [['सागवान (टीक)', '#9A6B3C'], ['शीशम', '#6B3A22']];
+const fins = [['प्राकृतिक', '#B98A55'], ['अखरोटी', '#5C2A1E'], ['गहरा महोगनी', '#3E1A14'], ['हल्का हनी', '#C99B5B']];
+const workL = [['brass', 'पीतल के बटन / जड़ाई'], ['jaali', 'जाली'], ['carve', 'हाथ की नक्काशी']];
+const sizes = ['3+1+1', '3+2', '3+1+1+1'];
+const w = this.state.work;
+const tone = fins[this.state.fin][1];
+return {
+woods: woods.map(([t, c], i) => ({ t, cls: i === this.state.wood ? 'opt on' : 'opt', pick: () => this.setState({ wood: i }) })),
+fins: fins.map(([t, c], i) => ({ t, sw: 'width:44px;height:44px;border-radius:22px;background:' + c + ';border:3px solid ' + (i === this.state.fin ? '#C9A24A' : '#FFFFFF') + ';box-shadow:0 0 0 1px #D5D2C8', lbl: i === this.state.fin ? 'font:800 12px/16px Mukta,sans-serif;color:#0F1E3D' : 'font:400 12px/16px Mukta,sans-serif;color:#4B5468', pick: () => this.setState({ fin: i }) })),
+works: workL.map(([k, t]) => ({ t, cls: w[k] ? 'tick on' : 'tick', mark: w[k] ? '✓' : '', pick: () => this.setState({ work: { ...w, [k]: !w[k] } }) })),
+sizes: sizes.map((t, i) => ({ t, cls: i === this.state.size ? 'opt on' : 'opt', pick: () => this.setState({ size: i }) })),
+tone,
+summary: 'सोफ़ा सेट ' + sizes[this.state.size] + ' · ' + woods[this.state.wood][0] + ' · ' + fins[this.state.fin][0] + ' फ़िनिश' + (workL.filter(([k]) => w[k]).length ? ' · ' + workL.filter(([k]) => w[k]).map(([, t]) => t).join(', ') : '')
+};
+}
+}
+</script>
+</body>
+</html>

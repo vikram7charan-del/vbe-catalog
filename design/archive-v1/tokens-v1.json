@@ -1,0 +1,360 @@
+{
+ "name": "VBE Shahi",
+ "version": 1,
+ "meta": {
+  "description": "Vande Bharat Enterprises — शाही विरासत (नेवी + सोना) पर सफ़ेद खुली जगह। कदम 2, 13-12-2026।",
+  "contact": {
+   "whatsapp": "9509553600",
+   "wa_link": "https://wa.me/919509553600",
+   "note": "हर पेज, PDF, वेबसाइट, कार्ड पर यही नंबर (विक्रम जी, 13-12-2026)"
+  }
+ },
+ "color": {
+  "themes": [
+   {
+    "id": "light",
+    "name": "दिन (सफ़ेद)"
+   },
+   {
+    "id": "dark",
+    "name": "शाही रात (नेवी)"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "surface",
+    "value": {
+     "light": "#FFFFFF",
+     "dark": "#0B1730"
+    },
+    "usage": "पेज की मुख्य ज़मीन। ज़्यादा सफ़ेद खुली जगह — सामान की फोटो इसी पर।"
+   },
+   {
+    "name": "surface-alt",
+    "value": {
+     "light": "#F7F5F0",
+     "dark": "#122249"
+    },
+    "usage": "हल्की हाथीदाँत पट्टी: खंड अलग करने, तालिका की धारी के लिए।"
+   },
+   {
+    "name": "surface-raised",
+    "value": {
+     "light": "#FFFFFF",
+     "dark": "#16295A"
+    },
+    "usage": "कार्ड, शीट, पॉपअप।"
+   },
+   {
+    "name": "ink",
+    "value": {
+     "light": "#141B2D",
+     "dark": "#F4EAD2"
+    },
+    "usage": "मुख्य अक्षर, surface और surface-alt पर (दोनों थीम में 4.5:1 से ऊपर)।"
+   },
+   {
+    "name": "ink-muted",
+    "value": {
+     "light": "#4B5468",
+     "dark": "#C8BFA6"
+    },
+    "usage": "दूसरे दर्जे के अक्षर, नोट, कैप्शन — surface पर।"
+   },
+   {
+    "name": "line",
+    "value": {
+     "light": "#E4E1D8",
+     "dark": "#2E4170"
+    },
+    "usage": "पतली रेखा, कार्ड की किनारी, तालिका की लकीर।"
+   },
+   {
+    "name": "navy",
+    "value": {
+     "light": "#0F1E3D",
+     "dark": "#0F1E3D"
+    },
+    "usage": "VBE का मूल नेवी — हेडर पट्टी, कवर, मुख्य बटन (लाइट थीम)।"
+   },
+   {
+    "name": "navy-700",
+    "value": {
+     "light": "#1C3363",
+     "dark": "#1C3363"
+    },
+    "usage": "नेवी का हल्का रूप — हेडर पर दूसरी परत।"
+   },
+   {
+    "name": "gold",
+    "value": {
+     "light": "#C9A24A",
+     "dark": "#C9A24A"
+    },
+    "usage": "सुनहरा — सिर्फ़ रेखा, किनारी, झरोखा, नेवी पर अक्षर। सफ़ेद पर अक्षर के लिए नहीं (कंट्रास्ट कम)।"
+   },
+   {
+    "name": "gold-ink",
+    "value": {
+     "light": "#8A6A1F",
+     "dark": "#E2C27A"
+    },
+    "usage": "सुनहरे अक्षर: लाइट थीम में सफ़ेद पर, डार्क में नेवी पर।"
+   },
+   {
+    "name": "gold-soft",
+    "value": {
+     "light": "#F6EDD6",
+     "dark": "#3A3320"
+    },
+    "usage": "सुनहरी हल्की भराई — OEM बिल्ले, खास पट्टी।"
+   },
+   {
+    "name": "brand",
+    "value": {
+     "light": "#0F1E3D",
+     "dark": "#C9A24A"
+    },
+    "usage": "मुख्य बटन/चुनाव की भराई (लाइट = नेवी, डार्क = सोना)।"
+   },
+   {
+    "name": "on-brand",
+    "value": {
+     "light": "#FFFFFF",
+     "dark": "#0F1E3D"
+    },
+    "usage": "brand भराई पर अक्षर।"
+   },
+   {
+    "name": "walnut",
+    "value": {
+     "light": "#5C2A1E",
+     "dark": "#5C2A1E"
+    },
+    "usage": "अखरोटी — हेरिटेज फर्नीचर की फोटो-फ्रेम/पृष्ठभूमि।"
+   },
+   {
+    "name": "maroon",
+    "value": {
+     "light": "#7A1F2B",
+     "dark": "#B0414F"
+    },
+    "usage": "बहुत कम — शाही कवर की धार, विशेष संग्रह।"
+   },
+   {
+    "name": "success",
+    "value": {
+     "light": "#2E7D5B",
+     "dark": "#6CC49A"
+    },
+    "usage": "'GeM पर उपलब्ध' जैसे हाँ-वाले निशान के अक्षर।"
+   },
+   {
+    "name": "success-soft",
+    "value": {
+     "light": "#E6F3EC",
+     "dark": "#173A2B"
+    },
+    "usage": "success अक्षर के पीछे की भराई।"
+   },
+   {
+    "name": "focus",
+    "value": {
+     "light": "#1C5FD6",
+     "dark": "#E2C27A"
+    },
+    "usage": "कीबोर्ड-फ़ोकस की अँगूठी (2px)।"
+   },
+   {
+    "name": "partner-blue",
+    "value": {
+     "light": "#2456A6",
+     "dark": "#7FA6E8"
+    },
+    "usage": "सिर्फ़ सहयोगी कंपनी AFI की पट्टी का निशान-रंग (उनके लोगो से)। VBE के अपने हिस्सों में नहीं।"
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "display": "\"Cinzel\", \"Times New Roman\", serif",
+   "heading-hi": "\"Tiro Devanagari Hindi\", \"Noto Serif Devanagari\", serif",
+   "sans": "\"Mukta\", \"Noto Sans Devanagari\", system-ui, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Display",
+    "family": "display",
+    "styles": [
+     {
+      "name": "display-xl",
+      "fontSize": "44px",
+      "lineHeight": "48px",
+      "fontWeight": 700,
+      "usage": "कवर/हीरो का अंग्रेज़ी शीर्षक।"
+     },
+     {
+      "name": "display-l",
+      "fontSize": "30px",
+      "lineHeight": "36px",
+      "fontWeight": 700,
+      "usage": "श्रेणी/सामान का अंग्रेज़ी नाम।"
+     },
+     {
+      "name": "eyebrow",
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": 500,
+      "letterSpacing": "0.18em",
+      "usage": "छोटी ऊपर-पंक्ति: VANDE BHARAT ENTERPRISES।"
+     }
+    ]
+   },
+   {
+    "name": "Heading (हिंदी)",
+    "family": "heading-hi",
+    "styles": [
+     {
+      "name": "h1-hi",
+      "fontSize": "30px",
+      "lineHeight": "42px",
+      "fontWeight": 400,
+      "usage": "हिंदी शीर्षक, display के साथ।"
+     },
+     {
+      "name": "h2-hi",
+      "fontSize": "22px",
+      "lineHeight": "32px",
+      "fontWeight": 400,
+      "usage": "खंड के हिंदी शीर्षक, नारा।"
+     }
+    ]
+   },
+   {
+    "name": "Text",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "title",
+      "fontSize": "20px",
+      "lineHeight": "28px",
+      "fontWeight": 800,
+      "usage": "कार्ड का नाम (हिंदी/अंग्रेज़ी दोनों)।"
+     },
+     {
+      "name": "body",
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontWeight": 400,
+      "usage": "मुख्य पाठ। फ़ोन पर इससे छोटा नहीं।"
+     },
+     {
+      "name": "body-strong",
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontWeight": 600,
+      "usage": "ज़ोर वाला पाठ, बटन।"
+     },
+     {
+      "name": "small",
+      "fontSize": "13px",
+      "lineHeight": "18px",
+      "fontWeight": 400,
+      "usage": "कैप्शन, तालिका का नोट।"
+     },
+     {
+      "name": "label",
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": 600,
+      "letterSpacing": "0.06em",
+      "usage": "बिल्ला, तालिका का शीर्ष।"
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "space-1",
+    "value": "4px",
+    "usage": "बिल्ले के अंदर।"
+   },
+   {
+    "name": "space-2",
+    "value": "8px",
+    "usage": "आइकन और शब्द के बीच।"
+   },
+   {
+    "name": "space-3",
+    "value": "12px",
+    "usage": "बिल्लों के बीच, तालिका का खाना।"
+   },
+   {
+    "name": "space-4",
+    "value": "16px",
+    "usage": "फ़ोन पर पेज का किनारा, कार्ड का अंदर।"
+   },
+   {
+    "name": "space-6",
+    "value": "24px",
+    "usage": "कार्डों के बीच।"
+   },
+   {
+    "name": "space-8",
+    "value": "32px",
+    "usage": "खंडों के बीच (फ़ोन)।"
+   },
+   {
+    "name": "space-12",
+    "value": "48px",
+    "usage": "खंडों के बीच (डेस्कटॉप/A4)।"
+   },
+   {
+    "name": "space-16",
+    "value": "64px",
+    "usage": "हीरो की खुली जगह।"
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "radius-sm",
+    "value": "6px",
+    "usage": "तालिका, छोटा बटन।"
+   },
+   {
+    "name": "radius-md",
+    "value": "12px",
+    "usage": "बटन, इनपुट, फोटो।"
+   },
+   {
+    "name": "radius-lg",
+    "value": "20px",
+    "usage": "कार्ड, शीट।"
+   },
+   {
+    "name": "radius-pill",
+    "value": "999px",
+    "usage": "बिल्ले।"
+   }
+  ]
+ },
+ "shadow": {
+  "tokens": [
+   {
+    "name": "shadow-card",
+    "value": "0 1px 2px rgba(15,30,61,0.06), 0 8px 24px rgba(15,30,61,0.08)",
+    "usage": "सफ़ेद कार्ड — हल्की, नेवी-रंगी छाया।"
+   },
+   {
+    "name": "shadow-lift",
+    "value": "0 2px 4px rgba(15,30,61,0.08), 0 16px 40px rgba(15,30,61,0.14)",
+    "usage": "दबाने/उठे कार्ड, नीचे की पक्की पट्टी।"
+   }
+  ]
+ }
+}

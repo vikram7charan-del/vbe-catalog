@@ -1,0 +1,52 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>VBE शाही</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .navy { fill:var(--navy); }
+  .gold { fill:var(--gold); }
+  .walnut { fill:var(--walnut); }
+  .tint { fill:var(--gold-soft); }
+  .blk { rx:var(--radius-md); }
+  .arch { fill:none; stroke:var(--gold); stroke-width:2; }
+  .arch.on-gold { stroke:var(--navy); }
+  .words { position:absolute; left:var(--space-12); bottom:var(--space-12); max-width:440px; }
+  .name { margin:0; font-family:"Cinzel","Tiro Devanagari Hindi",serif; font-weight:700; font-size:92px; line-height:.95; color:var(--ink); }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      navy 200×272 bled off the top (the identity, largest) · gold-soft 96×104 · gold 96×120 · walnut 112×208 bled off the right — ≈40% of 960×288
+  arrangement one tall navy slab with satellites, bottoms on one line space-8 above the edge, space-4 gutters
+  pattern     jharokha arches, from "राजस्थानी झरोखा, सागवान-शीशम की कारीगरी": three nested arch outlines in gold cut into the navy slab, one navy arch on the gold block
+  scales      sides in space-4/space-8 multiples; gutters space-4; corners radius-md; arch stroke 2 = the hairline the system uses for gold rules
+-->
+<rect class="navy blk" x="16" y="-16" width="200" height="272" rx="12"/>
+<rect class="tint blk" x="232" y="32" width="96" height="104" rx="12"/>
+<rect class="gold blk" x="232" y="152" width="96" height="104" rx="12"/>
+<rect class="walnut blk" x="344" y="48" width="152" height="208" rx="12"/>
+<path class="arch" d="M56 232V128Q56 72 116 64Q176 72 176 128V232"/>
+<path class="arch" d="M72 232V132Q72 88 116 82Q160 88 160 132V232"/>
+<path class="arch" d="M88 232V138Q88 104 116 100Q144 104 144 138V232"/>
+<path class="arch on-gold" d="M256 256V200Q256 176 280 172Q304 176 304 200V256"/>
+<path class="arch" d="M376 256V128Q376 96 420 90Q464 96 464 128V256"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">VBE शाही</h1>
+<p class="tag">विरासत की कारीगरी, भरोसे की आपूर्ति।</p>
+</div>
+</div>
+</body>
+</html>
