@@ -104,7 +104,7 @@ def rice():
 <h1 style="margin:4px 0 0;font:700 27px/32px Cinzel,serif;color:#0F1E3D">Rice Cooking Machine</h1>
 <div style="font:600 13px/18px Mukta,sans-serif;letter-spacing:.06em;color:#4B5468">ENERGY SAVING FOOD STEAMER</div>
 <p style="margin:6px 0 0;font:400 18px/27px 'Tiro Devanagari Hindi',serif">चावल पकाने की भाप-मशीन — गैस (LPG) या बिजली</p></div>
-<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Officer's Mess</span><span class="chip">JCO Mess</span><span class="chip">Cook House</span><span class="chip" style="background:#E6F3EC;border-color:#E6F3EC;color:#2E7D5B">✓ GeM पर उपलब्ध</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Officer's Mess</span><span class="chip">JCO Mess</span><span class="chip">Cook House</span><span class="chip">Field Area / फ़ील्ड एरिया</span><span class="chip" style="background:#E6F3EC;border-color:#E6F3EC;color:#2E7D5B">✓ GeM पर उपलब्ध</span></div>
 <div style="border:1px solid #E4E1D8;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px">
 <p class="sec" style="margin:0">क्षमता चुनें</p>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"><button class="opt" type="button">10 kg</button><button class="opt on" type="button" aria-pressed="true">20 kg</button><button class="opt" type="button">30 kg</button><button class="opt" type="button">60 kg</button></div>

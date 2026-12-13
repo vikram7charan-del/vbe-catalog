@@ -8,6 +8,10 @@
 - घटक (बटन, बिल्ले, कार्ड, तालिका, वॉटरमार्क, AFI पट्टी) की CSS: `design/kadam-2-design-system/components/bundle.css` (क्लास `vbe-…`) और हर घटक का `README.md` + `preview.html`
 - लोगो: `design/kadam-2-design-system/assets/Logos/*.svg` (अक्षर पहले से path में बदले हैं, फ़ॉन्ट नहीं चाहिए)
 
+## संपर्क (पक्का)
+
+हर पेज, PDF, वेबसाइट और कार्ड पर एक ही नंबर: **WhatsApp / कॉल 9509553600** — लिंक `https://wa.me/919509553600` (विक्रम जी, 13-12-2026; `tokens.json` → `meta.contact` में भी)।
+
 ## वेबसाइट में कैसे लगाएँ (छोटा)
 
 1. `tokens.json` से CSS चर बनाएँ: हर रंग `--<name>` (लाइट थीम `:root`, डार्क `[data-theme="dark"]`), `--space-*`, `--radius-*`, `--shadow-*`, फ़ॉन्ट `--font-display` / `--font-heading-hi` / `--font-sans`।

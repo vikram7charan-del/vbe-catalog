@@ -17,7 +17,7 @@ def img(name):
     return '/_blob/' + B[name]
 
 
-PHONE = '6367183480'
+PHONE = "9509553600"
 
 CSS_A4 = """
 .pg{width:794px;height:1123px;box-sizing:border-box;position:relative;background:#FFFFFF;color:#141B2D;font-family:Mukta,sans-serif;display:flex;flex-direction:column;overflow:hidden}
@@ -68,7 +68,7 @@ ROWS = [("4 ट्रे, एक दरवाज़ा", 10, 96, 24, "0.61", "6 
         ("24 ट्रे, दो दरवाज़े", 60, 576, 144, "1.23", "24 kW, 380V (थ्री फेज़)")]
 
 TOOLS = [("t-gloves", "Silver Cotton Gloves", "गर्मी से बचाने वाले दस्ताने"), ("t-piping-bag", "Disposable Piping Bag", "क्रीम भरने की थैली"),
-         ("t-cookie-plain", "Cookie Cutter Plain", "गोल कुकी कटर सेट"), ("t-nozzle-set", "Nozzel Set 24 Pc", "सजावट नोज़ल, 24 पीस"),
+         ("t-cookie-plain", "Cookie Cutter Plain", "गोल कुकी कटर सेट"), ("t-nozzle-set", "Nozzle Set 24 Pc", "सजावट नोज़ल, 24 पीस"),
          ("t-pizza-cutter", "Pizza Dough Cutter", "आटे में छेद करने का रोलर"), ("t-silpat", "Silicon Silpat", "बेकिंग की सिलिकॉन शीट"),
          ("t-cake-smoother", "Cake Smoother", "केक चिकना करने का औज़ार"), ("t-butter-brush", "Butter Brush", "मक्खन/तेल का ब्रश"),
          ("t-kitchen-timer", "Kitchen Timer", "रसोई की घड़ी"), ("t-oven-thermo", "Oven Thermometer", "ओवन का तापमापी"),
@@ -86,7 +86,7 @@ def page_rice():
 <div><p class="eb">Mess · Cook House · Ambala Frost</p>
 <h2 class="t1">Rice Cooking Machine</h2><p class="t1s">ENERGY SAVING FOOD STEAMER</p>
 <p class="th">चावल पकाने की भाप-मशीन — 10, 20, 30, 60 kg · गैस (LPG) या बिजली</p></div>
-<div class="chips"><span class="chip">Officer's Mess</span><span class="chip">JCO Mess</span><span class="chip">Cook House</span><span class="chip">ट्रेनिंग एरिया</span></div>
+<div class="chips"><span class="chip">Officer's Mess</span><span class="chip">JCO Mess</span><span class="chip">Cook House</span><span class="chip">Field Area / फ़ील्ड एरिया</span></div>
 <div class="lineup">
 <figure><img src="{img('rice-60')}" alt="60 kg मॉडल" style="height:192px"><figcaption>60 kg</figcaption></figure>
 <figure><img src="{img('rice-30')}" alt="30 kg मॉडल" style="height:166px"><figcaption>30 kg</figcaption></figure>
