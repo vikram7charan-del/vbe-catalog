@@ -16,11 +16,12 @@
 ## अब तक (13-12-2026)
 - यह साइट: 276 वस्तु-पेज, 20 श्रेणी, A4 PDF (commit 5c7f111) — पुराना रूप, अभी चालू।
 - कैटलॉग Duet: नई निजी झलक में ChatGPT के 6 विचार (One Partner. Every Business Need., Why VBE, कंपनी परिचय, SKU जैसे VBE-FUR-012, मात्रा वाला कोटेशन, पूछताछ-लॉग) — **अभी इस रिपो में नहीं**।
-- डिज़ाइन-स्टूडियो Duet: नया "महँगी कंपनी" रूप (v2) — लोगो (क) झरोखा मुख्य, (ख) शाही मुहर = मुहर; 7 पेज कैटलॉग PDF, विज़िटिंग कार्ड, पाँचों फर्म के लेटरहेड + कोटेशन — **अब इस रिपो में (13-12 18:2x, main)**: `design/` (पूरा ब्योरा `design/README.md` + `design/HANDOVER.md`) और झलक `preview/`। विक्रम जी की जाँच बाकी, प्रेस को नहीं भेजा।
+- डिज़ाइन-स्टूडियो Duet: नया "महँगी कंपनी" रूप (v2) — लोगो (क) झरोखा मुख्य; 7 पेज कैटलॉग PDF — **इस रिपो में (13-12, main)**; विज़िटिंग कार्ड, फर्म के लेटरहेड-कोटेशन और मुहर सिर्फ़ निजी रिपो vbe-hisab-app के `design/` में: `design/` (पूरा ब्योरा `design/README.md` + `design/HANDOVER.md`) और झलक `preview/`। विक्रम जी की जाँच बाकी, प्रेस को नहीं भेजा।
 - विक्रम जी की माँग: वेबसाइट पहले अंग्रेज़ी (प्रोफ़ेशनल), ठीक नीचे औपचारिक हिंदी — प्रीमियम, ऑफ़िसरों के लायक।
 
 ## कहाँ छोड़ा / आगे क्या
-- [x] डिज़ाइन-स्टूडियो का काम रिपो में (13-12): `design/` (tokens.json v2, README v2, HANDOVER, लोगो + छोटे रूप `design/v2-naya-roop/logo/`, छपाई PDF `design/v2-print/`, पुराना v1 `design/archive-v1/` व `design/kadam-*`) + झलक `preview/` (index, product, cover, card, logos, logo-small)। `site/` नहीं छुआ। शाखा `design-studio` में भी वही design/ है।
+- [x] डिज़ाइन-स्टूडियो का काम रिपो में (13-12): `design/` (tokens.json v2, README v2, HANDOVER, लोगो + छोटे रूप `design/v2-naya-roop/logo/`, कैटलॉग PDF `design/v2-print/`, पुराना v1 `design/archive-v1/` व `design/kadam-*`) + झलक `preview/` (index, product, cover, logo-small)। `site/` नहीं छुआ। शाखा `design-studio` में भी वही design/ है।
+- [x] 13-12 देर रात: कार्ड, फर्म के लेटरहेड-कोटेशन, मुहर और उनका कोड → निजी रिपो vbe-hisab-app `design/` (ceb5c1a), यहाँ से हटाए (सामान्य commit; पुराने commit में अब भी दिखते हैं)। इस रिपो में फर्म का कोई कागज़ न जोड़ें।
 - [ ] कैटलॉग Duet की झलक (ChatGPT के 6 विचार) भी `preview/` में आए।
 - [ ] नई साइट v2 रूप में: `design/README.md` के "वेबसाइट में कैसे लगाएँ" से; फिर विक्रम जी की हाँ लेकर ही `site/` बदले।
 - [ ] claude.ai का Design System आर्टिफैक्ट अभी v1 — v2 के लिए अपडेट बाकी (तब तक `design/tokens.json` ही सच)।
