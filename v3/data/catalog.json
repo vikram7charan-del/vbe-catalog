@@ -1,0 +1,157 @@
+{
+ "_note": "VBE वेबसाइट v3 का डेटा। मॉडल नंबर पहले docs/model-numbers.md में दर्ज हो, फिर यहाँ। नंबर कभी न बदले, न दोबारा दिया जाए। price खाली = 'Price on request'. ख़रीद भाव यहाँ कभी नहीं।",
+ "categories": [
+  {
+   "cc": "10",
+   "en": "Kitchen & Mess Equipment",
+   "hi": "किचन व मेस उपकरण",
+   "drive": "01-Kitchen-Equipment"
+  },
+  {
+   "cc": "20",
+   "en": "Furniture",
+   "hi": "फर्नीचर",
+   "drive": "02-Furniture"
+  },
+  {
+   "cc": "30",
+   "en": "RO & Water Solutions",
+   "hi": "आरओ व जल समाधान",
+   "drive": "03-RO-Water"
+  },
+  {
+   "cc": "40",
+   "en": "Coolers & Cooling",
+   "hi": "कूलर व ठंडक",
+   "drive": "04-Coolers"
+  },
+  {
+   "cc": "50",
+   "en": "IT & Computers",
+   "hi": "आईटी व कंप्यूटर",
+   "drive": "05-IT-Computers"
+  },
+  {
+   "cc": "60",
+   "en": "Training & Sports Items",
+   "hi": "ट्रेनिंग व खेल का सामान",
+   "drive": "06-Training-Items"
+  },
+  {
+   "cc": "70",
+   "en": "Electrical",
+   "hi": "बिजली का सामान",
+   "drive": "07-Electrical"
+  },
+  {
+   "cc": "80",
+   "en": "Other Items",
+   "hi": "अन्य सामान",
+   "drive": "08-Other-Items"
+  }
+ ],
+ "subcategories": [
+  {
+   "code": "10-01",
+   "en": "Cooking Ranges & Burners",
+   "hi": "कुकिंग रेंज व बर्नर"
+  },
+  {
+   "code": "10-02",
+   "en": "Ovens & Bakery",
+   "hi": "ओवन व बेकरी"
+  }
+ ],
+ "items": [
+  {
+   "model": "10-02-01",
+   "sku": "VB-OVN-1D1T",
+   "en": "VB Commercial Electric Deck Oven – Single Deck, 1 Tray",
+   "hi": "वीबी कमर्शियल इलेक्ट्रिक डेक ओवन – सिंगल डेक, 1 ट्रे",
+   "wa": "Electric Deck Oven 1 Deck 1 Tray",
+   "lead_en": "A compact electric deck oven for bread, buns, cakes, biscuits and pizza — built for canteens, messes, bakeries and hotels.",
+   "lead_hi": "ब्रेड, बन, केक, बिस्कुट और पिज़्ज़ा सेंकने के लिए छोटा इलेक्ट्रिक डेक ओवन — कैंटीन, मेस, बेकरी और होटल के लिए।",
+   "specs": [
+    [
+     "Type",
+     "प्रकार",
+     "Electric Deck Oven",
+     "इलेक्ट्रिक डेक ओवन"
+    ],
+    [
+     "Decks × Trays",
+     "डेक × ट्रे",
+     "1 Deck, 1 Tray",
+     "1 डेक, 1 ट्रे"
+    ],
+    [
+     "Power",
+     "बिजली खपत",
+     "4.4 kW",
+     "4.4 किलोवाट"
+    ],
+    [
+     "Voltage",
+     "वोल्टेज",
+     "230 V",
+     "230 वोल्ट"
+    ],
+    [
+     "Phase",
+     "फ़ेज़",
+     "Single Phase",
+     "सिंगल फ़ेज़"
+    ],
+    [
+     "Tray Size",
+     "ट्रे का नाप",
+     "400 × 600 mm",
+     "400 × 600 मिमी"
+    ],
+    [
+     "Dimensions",
+     "बाहरी नाप",
+     "915 × 700 × 400 mm",
+     "915 × 700 × 400 मिमी"
+    ],
+    [
+     "Material",
+     "बनावट",
+     "Stainless Steel & MS",
+     "स्टेनलेस स्टील व एमएस"
+    ]
+   ],
+   "price": null,
+   "photos": [
+    {
+     "n": 1,
+     "w": 1200,
+     "h": 675,
+     "src": "VB-OVN-1D1T_01.png"
+    },
+    {
+     "n": 2,
+     "w": 1200,
+     "h": 675,
+     "src": "VB-OVN-1D1T_02.png"
+    },
+    {
+     "n": 3,
+     "w": 1200,
+     "h": 675,
+     "src": "VB-OVN-1D1T_03.png"
+    }
+   ],
+   "added": "2026-12-14",
+   "line": "4.4 kW · 230 V Single Phase · Tray 400 × 600 mm",
+   "drive": "01-Kitchen-Equipment/Ovens/VB-OVN-1D1T  Electric Deck Oven - Single Deck 1 Tray 4.4kW"
+  }
+ ],
+ "home_slides": [
+  {
+   "model": "10-02-01",
+   "en": "Commercial Deck Ovens for Canteens & Bakeries",
+   "hi": "कैंटीन और बेकरी के लिए कमर्शियल डेक ओवन"
+  }
+ ]
+}
