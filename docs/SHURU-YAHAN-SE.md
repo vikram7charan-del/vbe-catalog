@@ -36,3 +36,14 @@
 - [ ] फोटो: विक्रम जी AI से 10-10 फोटो बनाकर देंगे (पहले 10: शीशम बेड, सागवान सोफ़ा, डाइनिंग सेट, ऑफ़िसर डेस्क, RO 500 LPH, डेज़र्ट कूलर, 3-बर्नर रेंज, बेन-मैरी, डेस्कटॉप, रैपलिंग रस्सी/टारगेट) + असली फोटो (फर्नीचर, RO, कूलर, वर्कशॉप)।
 - [ ] AFI से बिना वॉटरमार्क की HD फोटो।
 - [ ] ईमेल बटन: विक्रम जी का पता बाकी (या हटाना)।
+
+## 📸 फोटो-भंडार (14-12-2026) — HD फोटो Google Drive में, वेबसाइट पर सिर्फ़ छोटी
+- Drive फ़ोल्डर **VBE-Photo-Library** (vikram7charan@gmail.com): https://drive.google.com/drive/folders/12kzEwBGpiltokV9JXeFB4tuUnQlGMyAm
+- नक्शा-शीट **VBE-Photo-Index (नक्शा)**: https://docs.google.com/spreadsheets/d/1Abfp-a4TsXWnl77hr1ZmlV6hULQHzhsdzvKCUoiCKvQ
+- नियम-पत्र: उसी फ़ोल्डर में "README - हर Claude खाता पहले पढ़े"।
+- ढाँचा: 00-Inbox (विक्रम जी नई फोटो यहाँ) · 01-Kitchen-Equipment · 02-Furniture · 03-RO-Water · 04-Coolers · 05-IT-Computers · 06-Training-Items · 07-Electrical · 08-Other-Items · 99-Videos
+  → उप-श्रेणी → "SKU  नाम" फ़ोल्डर → `<SKU>_01.png…` (AI), `<SKU>_ACTUAL_01.jpg` (असली), `specs.txt`।
+- पहला सामान: VB-OVN-1D1T (01-Kitchen-Equipment/Ovens) — 3 AI + 1 असली फोटो + specs।
+- HD फोटो कभी न मिटें/बदलें। वेबसाइट: WebP 1200px ≤ 80 KB + 400px झलक, हर सामान ≤ 4, AI पर "Representative image / सांकेतिक चित्र", असली पर "Actual Model / वास्तविक मॉडल"।
+- दूसरा Claude खाता: उस खाते में Google Drive कनेक्टर इसी Gmail से जोड़ो, तभी फ़ोल्डर दिखेगा।
+- [ ] वेबसाइट पर VB-OVN-1D1T का पेज + स्लाइडर (झलक दिखाकर)।
