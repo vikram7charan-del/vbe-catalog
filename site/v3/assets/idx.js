@@ -1,0 +1,1 @@
+window.VBE={"items": [{"m": "10-02-01", "sku": "VB-OVN-1D1T", "en": "VB Commercial Electric Deck Oven – Single Deck, 1 Tray", "hi": "वीबी कमर्शियल इलेक्ट्रिक डेक ओवन – सिंगल डेक, 1 ट्रे", "wa": "Electric Deck Oven 1 Deck 1 Tray", "url": "m/10-02-01.html", "img": "photos/10-02-01/1-400.webp"}]};
